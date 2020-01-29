@@ -1,4 +1,1 @@
-
-***
-
-_josefglatz/TYPO3-Distribution_
+@TODO: Frontpage
